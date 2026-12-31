@@ -1,0 +1,357 @@
+{
+  "opengym_plan": 1,
+  "exported": "2026-12-30",
+  "name": "Beginner Powerbuilding 4-Day (Upper / Lower)",
+  "unit": "lb",
+  "from": "Nick",
+  "week": {
+    "1": ["upper-a"],
+    "2": ["lower-a"],
+    "4": ["upper-b"],
+    "5": ["lower-b"]
+  },
+  "routines": [
+    {
+      "id": "upper-a",
+      "name": "Upper A",
+      "emoji": "barbell",
+      "note": "Heavy paused bench (linear +2.5-5 lb/wk @ 2-3 RIR), chest-supported back, and upper hypertrophy (double progression @ 1-2 RIR). 14 sets (~45-50 min).",
+      "ex": [
+        {
+          "id": "0025",
+          "sets": 3,
+          "reps": 5,
+          "prog": "linear",
+          "inc": 2.5,
+          "restSec": 180,
+          "tempo": "2-1-X-0",
+          "warmupSets": 3,
+          "note": "Light-touch 0.5-1s chest pause, ~2-3 RIR. Start near 5/3/1 5s-week weight; bump 2.5-5 lb weekly when crisp."
+        },
+        {
+          "id": "1350",
+          "sets": 3,
+          "repsMin": 6,
+          "reps": 10,
+          "prog": "double",
+          "inc": 5,
+          "restSec": 150,
+          "subs": ["0327"],
+          "note": "Chest-supported row to spare lower back, ~2-3 RIR. Control the stretch."
+        },
+        {
+          "id": "0314",
+          "sets": 2,
+          "repsMin": 8,
+          "reps": 12,
+          "prog": "double",
+          "inc": 5,
+          "restSec": 90,
+          "tempo": "2-0-X-0",
+          "subs": ["0047"],
+          "note": "1-2 RIR, full stretch at bottom. Increase load once both sets hit 12."
+        },
+        {
+          "id": "2330",
+          "sets": 2,
+          "repsMin": 8,
+          "reps": 12,
+          "prog": "double",
+          "inc": 5,
+          "restSec": 90,
+          "subs": ["0017", "0198"],
+          "note": "1-2 RIR, full overhead stretch on every rep."
+        },
+        {
+          "id": "0334",
+          "sets": 2,
+          "repsMin": 12,
+          "reps": 20,
+          "prog": "double",
+          "inc": 5,
+          "sg": "ua-iso",
+          "sgName": "Delts + Triceps",
+          "sgRest": 90,
+          "sgGap": 15,
+          "subs": ["0178"],
+          "note": "1-2 RIR; wide 12-20 range fits 5 lb DB jumps. Add a 3rd set after 4-6 weeks if time/recovery allow."
+        },
+        {
+          "id": "0194",
+          "sets": 2,
+          "repsMin": 10,
+          "reps": 15,
+          "prog": "double",
+          "inc": 5,
+          "sg": "ua-iso",
+          "sgName": "Delts + Triceps",
+          "sgRest": 90,
+          "sgGap": 15,
+          "subs": ["0241"],
+          "note": "1-2 RIR, deep overhead stretch for triceps long head."
+        }
+      ]
+    },
+    {
+      "id": "lower-a",
+      "name": "Lower A",
+      "emoji": "legs",
+      "note": "Heavy back squat (linear +5 lb/wk @ 2-3 RIR), RDL, and lower hypertrophy. Take extra hinge warm-ups at 6 AM for spine stiffness. 13 sets (~45-50 min).",
+      "ex": [
+        {
+          "id": "0043",
+          "sets": 3,
+          "reps": 5,
+          "prog": "linear",
+          "inc": 5,
+          "restSec": 180,
+          "tempo": "2-0-X-0",
+          "warmupSets": 4,
+          "note": "Controlled depth, no bottom crash, ~2-3 RIR. Add 5 lb weekly when all 3x5 stay clean."
+        },
+        {
+          "id": "0085",
+          "sets": 2,
+          "repsMin": 6,
+          "reps": 8,
+          "prog": "double",
+          "inc": 5,
+          "restSec": 150,
+          "tempo": "3-0-X-0",
+          "warmupSets": 2,
+          "note": "~2 RIR, controlled 3s lowering into hamstring stretch. Take full 2.5 min rest."
+        },
+        {
+          "id": "0739",
+          "sets": 2,
+          "repsMin": 8,
+          "reps": 12,
+          "prog": "double",
+          "inc": 10,
+          "restSec": 120,
+          "subs": ["0743"],
+          "note": "1-2 RIR, full knee flexion without lower-back rounding."
+        },
+        {
+          "id": "0599",
+          "sets": 3,
+          "repsMin": 10,
+          "reps": 15,
+          "prog": "double",
+          "inc": 5,
+          "sg": "la-iso",
+          "sgName": "Hamstrings + Calves",
+          "sgRest": 90,
+          "sgGap": 15,
+          "subs": ["0586"],
+          "note": "1-2 RIR, controlled stretch. Take last set to true 0 RIR occasionally in month 1 to calibrate effort."
+        },
+        {
+          "id": "0605",
+          "sets": 3,
+          "repsMin": 10,
+          "reps": 15,
+          "prog": "double",
+          "inc": 5,
+          "tempo": "2-1-X-0",
+          "sg": "la-iso",
+          "sgName": "Hamstrings + Calves",
+          "sgRest": 90,
+          "sgGap": 15,
+          "note": "1-2 RIR, pause 1s in the deep bottom stretch on every rep."
+        }
+      ]
+    },
+    {
+      "id": "upper-b",
+      "name": "Upper B",
+      "emoji": "barbell",
+      "note": "OHP lead-off + lighter paused bench for 2x/week barbell benching, back volume, and a 2-round delt/biceps tri-set. 17 sets (~48-55 min).",
+      "ex": [
+        {
+          "id": "1162",
+          "sets": 3,
+          "repsMin": 5,
+          "reps": 8,
+          "prog": "double",
+          "inc": 2.5,
+          "restSec": 180,
+          "warmupSets": 3,
+          "subs": ["0426"],
+          "note": "Brief 0.5-1s dead-stop pause on upper chest, ~2-3 RIR. Use 2.5 lb jumps once all sets hit 8."
+        },
+        {
+          "id": "0025",
+          "sets": 3,
+          "repsMin": 6,
+          "reps": 8,
+          "prog": "double",
+          "inc": 2.5,
+          "restSec": 120,
+          "tempo": "2-1-X-0",
+          "warmupSets": 2,
+          "note": "Lighter second bench exposure (~3 RIR). Track separately from Monday; crisp pause and bar path."
+        },
+        {
+          "id": "2330",
+          "sets": 3,
+          "repsMin": 6,
+          "reps": 10,
+          "prog": "double",
+          "inc": 5,
+          "restSec": 120,
+          "subs": ["0017", "0198"],
+          "note": "~2-3 RIR. Swap to Assisted Pull-Up (0017) if preferred."
+        },
+        {
+          "id": "1350",
+          "sets": 2,
+          "repsMin": 8,
+          "reps": 12,
+          "prog": "double",
+          "inc": 5,
+          "restSec": 90,
+          "subs": ["0327"],
+          "note": "1-2 RIR, chest-supported row. Full stretch and controlled pull."
+        },
+        {
+          "id": "0334",
+          "sets": 2,
+          "repsMin": 12,
+          "reps": 20,
+          "prog": "double",
+          "inc": 5,
+          "sg": "ub-iso",
+          "sgName": "Delts + Biceps",
+          "sgRest": 90,
+          "sgGap": 15,
+          "subs": ["0178"],
+          "note": "1-2 RIR. Second weekly side-delt exposure."
+        },
+        {
+          "id": "0602",
+          "sets": 2,
+          "repsMin": 12,
+          "reps": 20,
+          "prog": "double",
+          "inc": 5,
+          "sg": "ub-iso",
+          "sgName": "Delts + Biceps",
+          "sgRest": 90,
+          "sgGap": 15,
+          "subs": ["0154", "0383"],
+          "note": "1-2 RIR, sweep wide without shrugging traps."
+        },
+        {
+          "id": "0294",
+          "sets": 2,
+          "repsMin": 10,
+          "reps": 15,
+          "prog": "double",
+          "inc": 5,
+          "sg": "ub-iso",
+          "sgName": "Delts + Biceps",
+          "sgRest": 90,
+          "sgGap": 15,
+          "subs": ["0315", "0031"],
+          "note": "1-2 RIR, strict elbows and full stretch at bottom."
+        }
+      ]
+    },
+    {
+      "id": "lower-b",
+      "name": "Lower B",
+      "emoji": "legs",
+      "note": "Light back squat skill warm-up into heavy deadlifts (linear +5 lb/wk), then back-supported quad/hamstring work. Drop calves + abs first if short on time. 14 sets (~48-55 min).",
+      "ex": [
+        {
+          "id": "0043",
+          "sets": 2,
+          "reps": 3,
+          "prog": "off",
+          "restSec": 120,
+          "tempo": "2-0-X-0",
+          "warmupSets": 2,
+          "note": "Light skill work at Tuesday weight (~4 RIR); doubles as deadlift warm-up. Skip if you want deadlifts fresh."
+        },
+        {
+          "id": "0032",
+          "sets": 2,
+          "reps": 5,
+          "prog": "linear",
+          "inc": 5,
+          "restSec": 180,
+          "warmupSets": 3,
+          "subs": ["0811"],
+          "note": "~2-3 RIR, reset each rep cleanly. Extra 6 AM ramp-ups; swap to Trap Bar DL (0811) anytime."
+        },
+        {
+          "id": "0743",
+          "sets": 2,
+          "repsMin": 8,
+          "reps": 12,
+          "prog": "double",
+          "inc": 10,
+          "restSec": 120,
+          "subs": ["0739"],
+          "note": "1-2 RIR, back-supported quad builder after deadlifts. Full depth."
+        },
+        {
+          "id": "0585",
+          "sets": 2,
+          "repsMin": 10,
+          "reps": 15,
+          "prog": "double",
+          "inc": 5,
+          "sg": "lb-legs",
+          "sgName": "Quads + Hamstrings",
+          "sgRest": 90,
+          "sgGap": 15,
+          "note": "1-2 RIR. Recline seat slightly for greater rectus femoris stretch."
+        },
+        {
+          "id": "0599",
+          "sets": 2,
+          "repsMin": 10,
+          "reps": 15,
+          "prog": "double",
+          "inc": 5,
+          "sg": "lb-legs",
+          "sgName": "Quads + Hamstrings",
+          "sgRest": 90,
+          "sgGap": 15,
+          "subs": ["0586"],
+          "note": "1-2 RIR, full knee extension stretch each rep."
+        },
+        {
+          "id": "0605",
+          "sets": 2,
+          "repsMin": 10,
+          "reps": 15,
+          "prog": "double",
+          "inc": 5,
+          "tempo": "2-1-X-0",
+          "sg": "lb-fin",
+          "sgName": "Calves + Abs",
+          "sgRest": 75,
+          "sgGap": 15,
+          "note": "1-2 RIR, 1s bottom pause. Drop this superset first if short on morning time."
+        },
+        {
+          "id": "0175",
+          "sets": 2,
+          "repsMin": 10,
+          "reps": 15,
+          "prog": "double",
+          "inc": 5,
+          "sg": "lb-fin",
+          "sgName": "Calves + Abs",
+          "sgRest": 75,
+          "sgGap": 15,
+          "note": "1-2 RIR, curl ribcage toward pelvis rather than hinging at hips."
+        }
+      ]
+    }
+  ],
+  "customEx": []
+}

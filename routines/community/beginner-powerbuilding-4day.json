@@ -1,0 +1,250 @@
+{
+  "title": "Beginner Powerbuilding 4-Day (Upper / Lower)",
+  "author": {
+    "name": "Nick"
+  },
+  "license": "CC-BY-4.0",
+  "added": "2026-12-30",
+  "language": "en",
+  "goal": "strength",
+  "level": "beginner",
+  "split": "upper-lower",
+  "duration": 55,
+  "description": "Four-day upper/lower powerbuilding plan for strength beginners. Trains barbell bench and squat twice weekly with linear main-lift progression and focused hypertrophy volume.",
+  "about": "Designed for a 50 to 55 minute morning session window (58 working sets per week across four days).\n\nMain barbell lifts (bench press, back squat, deadlift) use weekly linear progression at roughly 2 to 3 RIR: add 2.5 to 5 lb on upper lifts and 5 lb on lower lifts when all sets stay crisp. Repeat a weight after a miss, drop 10 percent after two straight misses, and move a lift to waves or DUP after its third stall.\n\nOverhead press, secondary bench press, and all accessories use double progression: add reps until every set reaches the top of the range at 1 to 2 RIR, then increase load. Pair the final isolation exercises on each day as non-competing supersets to stay on schedule.",
+  "tags": [
+    "powerbuilding",
+    "barbell",
+    "hypertrophy",
+    "four days",
+    "linear progression"
+  ],
+  "sessions": [
+    {
+      "name": "Upper A",
+      "note": "Heavy paused bench lead-off, then chest-supported back and upper hypertrophy. Pair lateral raises and overhead triceps extensions as a superset.",
+      "exercises": [
+        {
+          "id": "0025",
+          "sets": 3,
+          "reps": 5,
+          "rest": 180,
+          "note": "Light-touch 0.5-1s chest pause, 2-3 RIR. Add 2.5-5 lb weekly when all reps stay crisp."
+        },
+        {
+          "id": "1350",
+          "sets": 3,
+          "reps": 10,
+          "repsMin": 6,
+          "rest": 150,
+          "note": "Chest-supported row to spare lower back, 2-3 RIR. Double progression."
+        },
+        {
+          "id": "0314",
+          "sets": 2,
+          "reps": 12,
+          "repsMin": 8,
+          "rest": 90,
+          "note": "1-2 RIR, full stretch at bottom. Bump weight once both sets hit 12."
+        },
+        {
+          "id": "2330",
+          "sets": 2,
+          "reps": 12,
+          "repsMin": 8,
+          "rest": 90,
+          "note": "1-2 RIR, full overhead lat stretch on every rep."
+        },
+        {
+          "id": "0334",
+          "sets": 2,
+          "reps": 20,
+          "repsMin": 12,
+          "rest": 15,
+          "note": "Superset with overhead triceps extension. 1-2 RIR; wide 12-20 range fits 5 lb DB jumps."
+        },
+        {
+          "id": "0194",
+          "sets": 2,
+          "reps": 15,
+          "repsMin": 10,
+          "rest": 90,
+          "note": "Superset with lateral raise. 1-2 RIR, full overhead stretch for triceps long head."
+        }
+      ]
+    },
+    {
+      "name": "Lower A",
+      "note": "Heavy back squat lead-off, then Romanian deadlift and lower hypertrophy. Take extra hinge warm-ups at 6 AM. Pair leg curl and calf raise.",
+      "exercises": [
+        {
+          "id": "0043",
+          "sets": 3,
+          "reps": 5,
+          "rest": 180,
+          "note": "Controlled depth without crashing at bottom, 2-3 RIR. Add 5 lb weekly when clean."
+        },
+        {
+          "id": "0085",
+          "sets": 2,
+          "reps": 8,
+          "repsMin": 6,
+          "rest": 150,
+          "note": "2 RIR, controlled 3s lowering into deep hamstring stretch. Warm up thoroughly at 6 AM."
+        },
+        {
+          "id": "0739",
+          "sets": 2,
+          "reps": 12,
+          "repsMin": 8,
+          "rest": 120,
+          "note": "1-2 RIR, full knee flexion without lower-back rounding."
+        },
+        {
+          "id": "0599",
+          "sets": 3,
+          "reps": 15,
+          "repsMin": 10,
+          "rest": 15,
+          "note": "Superset with standing calf raise. 1-2 RIR; take last set to 0 RIR monthly to calibrate effort."
+        },
+        {
+          "id": "0605",
+          "sets": 3,
+          "reps": 15,
+          "repsMin": 10,
+          "rest": 90,
+          "note": "Superset with seated leg curl. 1-2 RIR, pause 1s in the deep bottom stretch."
+        }
+      ]
+    },
+    {
+      "name": "Upper B",
+      "note": "Overhead press and lighter paused bench for 2x/week barbell benching. Pair lateral raises, reverse fly, and biceps curls as a 2-round tri-set.",
+      "exercises": [
+        {
+          "id": "1162",
+          "sets": 3,
+          "reps": 8,
+          "repsMin": 5,
+          "rest": 180,
+          "note": "Brief dead-stop pause on upper chest, 2-3 RIR. Use 2.5 lb jumps when all sets hit 8."
+        },
+        {
+          "id": "0025",
+          "sets": 3,
+          "reps": 8,
+          "repsMin": 6,
+          "rest": 120,
+          "note": "Lighter second weekly bench exposure (~3 RIR). Focus on crisp bar path and chest pause."
+        },
+        {
+          "id": "2330",
+          "sets": 3,
+          "reps": 10,
+          "repsMin": 6,
+          "rest": 120,
+          "note": "2-3 RIR. Substitute assisted pull-ups if preferred."
+        },
+        {
+          "id": "1350",
+          "sets": 2,
+          "reps": 12,
+          "repsMin": 8,
+          "rest": 90,
+          "note": "1-2 RIR, chest-supported row. Full stretch and controlled pull."
+        },
+        {
+          "id": "0334",
+          "sets": 2,
+          "reps": 20,
+          "repsMin": 12,
+          "rest": 15,
+          "note": "Tri-set with reverse fly and DB curl. 1-2 RIR; second weekly side-delt exposure."
+        },
+        {
+          "id": "0602",
+          "sets": 2,
+          "reps": 20,
+          "repsMin": 12,
+          "rest": 15,
+          "note": "Tri-set with lateral raise and DB curl. 1-2 RIR, sweep wide without shrugging."
+        },
+        {
+          "id": "0294",
+          "sets": 2,
+          "reps": 15,
+          "repsMin": 10,
+          "rest": 90,
+          "note": "Tri-set with lateral raise and reverse fly. 1-2 RIR, strict elbows and full bottom stretch."
+        }
+      ]
+    },
+    {
+      "name": "Lower B",
+      "note": "Light squat practice into heavy deadlifts, then back-supported quad/hamstring work. Drop calves + abs first if short on morning time.",
+      "exercises": [
+        {
+          "id": "0043",
+          "sets": 2,
+          "reps": 3,
+          "rest": 120,
+          "note": "Light skill practice at Tuesday weight (~4 RIR). Doubles as deadlift warm-up; skip if deadlifting fresh."
+        },
+        {
+          "id": "0032",
+          "sets": 2,
+          "reps": 5,
+          "rest": 180,
+          "note": "2-3 RIR, reset each rep cleanly. Extra 6 AM warm-ups; swap to trap bar deadlift anytime."
+        },
+        {
+          "id": "0743",
+          "sets": 2,
+          "reps": 12,
+          "repsMin": 8,
+          "rest": 120,
+          "note": "1-2 RIR, back-supported quad work after deadlifts. Full depth."
+        },
+        {
+          "id": "0585",
+          "sets": 2,
+          "reps": 15,
+          "repsMin": 10,
+          "rest": 15,
+          "note": "Superset with seated leg curl. 1-2 RIR; recline seat slightly for better rectus femoris stretch."
+        },
+        {
+          "id": "0599",
+          "sets": 2,
+          "reps": 15,
+          "repsMin": 10,
+          "rest": 90,
+          "note": "Superset with leg extension. 1-2 RIR, full stretch each rep."
+        },
+        {
+          "id": "0605",
+          "sets": 2,
+          "reps": 15,
+          "repsMin": 10,
+          "rest": 15,
+          "note": "Superset with cable crunch. 1-2 RIR, 1s bottom pause. Optional if pressed for time."
+        },
+        {
+          "id": "0175",
+          "sets": 2,
+          "reps": 15,
+          "repsMin": 10,
+          "rest": 75,
+          "note": "Superset with calf raise. 1-2 RIR, curl ribcage toward pelvis rather than hinging hips."
+        }
+      ]
+    }
+  ],
+  "schedule": [
+    [1, 0],
+    [2, 1],
+    [4, 2],
+    [5, 3]
+  ]
+}
